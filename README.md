@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 📝 Todo App
 
-## Getting Started
+A clean, minimal todo list app built with **Next.js 14** and **Tailwind CSS** — data persists in your browser via localStorage, no backend needed.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.x-38bdf8?style=flat-square&logo=tailwindcss)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+![Status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
+
+---
+
+## ✨ Features
+
+- ✅ Add new todos with a click or by pressing `Enter`
+- ✔️ Mark todos as complete (click to toggle)
+- 🗑️ Delete individual todos
+- 💾 Auto-save to `localStorage` — data stays after refresh
+- 📊 Progress counter (e.g. "2 dari 5 selesai")
+- 📱 Responsive — works on mobile and desktop
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) v18.18 or higher
+- npm (comes with Node.js)
+
+### Installation
 
 ```bash
+# 1. Clone this repository
+git clone https://github.com/gumelargr-code/todo-app.git
+
+# 2. Navigate into the project folder
+cd todo-app
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tech Stack
 
-## Learn More
+| Technology | Purpose |
+|---|---|
+| [Next.js 14](https://nextjs.org/) | React framework with App Router |
+| [React](https://react.dev/) | UI library (useState, useEffect) |
+| [Tailwind CSS](https://tailwindcss.com/) | Utility-first styling |
+| localStorage | Client-side data persistence |
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+todo-app/
+├── app/
+│   ├── page.js         # Main todo list page (Home component)
+│   ├── layout.js       # Root layout wrapper
+│   └── globals.css     # Global styles
+├── public/             # Static assets
+├── next.config.mjs     # Next.js configuration
+├── tailwind.config.js  # Tailwind configuration
+└── package.json
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🧠 Key Concepts Used
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Client Components** (`'use client'`) — required for browser APIs and interactivity
+- **useState** — manages todo list and input field state
+- **useEffect** — syncs state with localStorage on load and on every change
+- **Immutable state updates** — using spread operator instead of `.push()` to trigger re-renders correctly
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Filter todos (All / Active / Completed)
+- [ ] Edit existing todos inline
+- [ ] Due dates & priority levels
+- [ ] Dark mode toggle
+- [ ] Drag-and-drop reordering
+- [ ] Sync to database (Supabase / PlanetScale)
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+> Built as a learning project to explore Next.js App Router, React hooks, and client-side state management.
