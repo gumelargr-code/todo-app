@@ -85,10 +85,8 @@ todo-app/
 
 ## 🗺️ Roadmap
 
-- [ ] Filter todos (All / Active / Completed)
 - [ ] Edit existing todos inline
 - [ ] Due dates & priority levels
-- [ ] Dark mode toggle
 - [ ] Drag-and-drop reordering
 - [ ] Sync to database (Supabase / PlanetScale)
 
